@@ -1,6 +1,7 @@
 <p align="center"><img src="assets/banner.svg" alt="Pathan Sharuk Khan — Senior Full-Stack and Agentic AI Engineer. Fintech platforms in Angular and NestJS. AI agents that ask before they act." width="100%" /></p>
 
 <p align="center">
+<a href="https://sharuk-portfolio-ten.vercel.app/"><b>Portfolio</b></a> &nbsp;·&nbsp;
 <a href="https://www.linkedin.com/in/pathansharukkhan/"><b>LinkedIn</b></a> &nbsp;·&nbsp;
 <a href="mailto:sharukh.pathan245@gmail.com"><b>Email</b></a> &nbsp;·&nbsp;
 <a href="#featured-projects"><b>Projects</b></a> &nbsp;·&nbsp;
@@ -125,4 +126,4 @@ Claude certifications issued by Anthropic, verified on Credly.
 
 ## Connect
 
-[LinkedIn](https://www.linkedin.com/in/pathansharukkhan/) · [sharukh.pathan245@gmail.com](mailto:sharukh.pathan245@gmail.com)
+[Portfolio](https://sharuk-portfolio-ten.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/pathansharukkhan/) · [sharukh.pathan245@gmail.com](mailto:sharukh.pathan245@gmail.com)
