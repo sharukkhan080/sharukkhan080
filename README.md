@@ -32,7 +32,7 @@ On the AI side I build agents that are useful *and* accountable: tool calls behi
 
 ## Featured projects
 
-### NOVA — privacy-first AI assistant
+### [NOVA — privacy-first AI assistant](https://github.com/sharukkhan080/nova-ai)
 A full-stack assistant that turns conversations into tasks, reminders and answers, and **asks before it changes anything**.
 
 - Claude and Ollama behind one provider interface, streamed over SSE
@@ -42,7 +42,7 @@ A full-stack assistant that turns conversations into tasks, reminders and answer
 - 650+ automated tests across API, web and end-to-end
 
 `Angular 22` `NestJS` `PostgreSQL` `Prisma` `Claude` `Ollama` `MCP`<br/>
-▶ [Demo video](https://drive.google.com/file/d/1rcqpefKZRgAy6yIHl0CFIEhUkXltJzfm/view) · Source: private, public release in preparation
+**[Source](https://github.com/sharukkhan080/nova-ai)** · ▶ [Demo video](https://drive.google.com/file/d/1rcqpefKZRgAy6yIHl0CFIEhUkXltJzfm/view)
 
 ### WillSeva — AI will planner
 🏆 **2nd Runner-Up, BFSI AI Hackathon 2026** · primary developer on a three-person team
