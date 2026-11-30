@@ -31,7 +31,7 @@ On the AI side I build agents that are useful *and* accountable: tool calls behi
 
 ## Featured projects
 
-### EVA — privacy-first AI assistant
+### NOVA — privacy-first AI assistant
 A full-stack assistant that turns conversations into tasks, reminders and answers, and **asks before it changes anything**.
 
 - Claude and Ollama behind one provider interface, streamed over SSE
