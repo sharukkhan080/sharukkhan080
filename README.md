@@ -32,7 +32,7 @@ On the AI side I build agents that are useful *and* accountable: tool calls behi
 
 ## Featured projects
 
-### [NOVA — privacy-first AI assistant](https://github.com/sharukkhan080/nova-ai)
+### [EVA — privacy-first AI assistant](https://github.com/sharukkhan080/eva-ai)
 A full-stack assistant that turns conversations into tasks, reminders and answers, and **asks before it changes anything**.
 
 - Claude and Ollama behind one provider interface, streamed over SSE
@@ -42,7 +42,7 @@ A full-stack assistant that turns conversations into tasks, reminders and answer
 - 650+ automated tests across API, web and end-to-end
 
 `Angular 22` `NestJS` `PostgreSQL` `Prisma` `Claude` `Ollama` `MCP`<br/>
-**[Source](https://github.com/sharukkhan080/nova-ai)** · ▶ [Demo video](https://drive.google.com/file/d/1rcqpefKZRgAy6yIHl0CFIEhUkXltJzfm/view)
+**[Source](https://github.com/sharukkhan080/eva-ai)** · ▶ [Demo video](https://drive.google.com/file/d/1rcqpefKZRgAy6yIHl0CFIEhUkXltJzfm/view)
 
 ### [AI Code Review Agent](https://github.com/sharukkhan080/ai-code-review-agent)
 A command-line reviewer that sends pull request diffs to Claude and **posts nothing until a person approves the review plan**.
