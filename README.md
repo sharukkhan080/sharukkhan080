@@ -44,6 +44,17 @@ A full-stack assistant that turns conversations into tasks, reminders and answer
 `Angular 22` `NestJS` `PostgreSQL` `Prisma` `Claude` `Ollama` `MCP`<br/>
 **[Source](https://github.com/sharukkhan080/nova-ai)** · ▶ [Demo video](https://drive.google.com/file/d/1rcqpefKZRgAy6yIHl0CFIEhUkXltJzfm/view)
 
+### [AI Code Review Agent](https://github.com/sharukkhan080/ai-code-review-agent)
+A command-line reviewer that sends pull request diffs to Claude and **posts nothing until a person approves the review plan**.
+
+- Pull request text kept apart from instructions; injection attempts reported as findings; the model has no tools
+- Every finding validated with Zod and anchored to a line the PR actually added
+- Comment fingerprints prevent duplicates; approval is void if the plan or the PR changes
+- Key-free mock reviewer, 39 tests and CI
+
+`TypeScript` `Claude` `Zod` `GitHub API` `Vitest`<br/>
+**[Source](https://github.com/sharukkhan080/ai-code-review-agent)**
+
 ### WillSeva — AI will planner
 🏆 **2nd Runner-Up, BFSI AI Hackathon 2026** · primary developer on a three-person team
 
