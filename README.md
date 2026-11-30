@@ -55,6 +55,17 @@ A command-line reviewer that sends pull request diffs to Claude and **posts noth
 `TypeScript` `Claude` `Zod` `GitHub API` `Vitest`<br/>
 **[Source](https://github.com/sharukkhan080/ai-code-review-agent)**
 
+### [Enterprise Full-Stack Starter](https://github.com/sharukkhan080/enterprise-fullstack-starter)
+A reference app for a role-based approval workflow (expense claims), built to show the engineering around the feature.
+
+- Session cookies with server-side revocation; role guard plus a unit-tested policy for ownership and separation of duties
+- Optimistic concurrency, RFC 9457 errors, OpenAPI docs, append-only audit trail enforced by PostgreSQL
+- Angular signals and NgRx SignalStore; accessible, responsive UI
+- Unit, integration and Playwright tests with axe checks; Docker stack smoke-tested in CI
+
+`Angular` `NgRx SignalStore` `NestJS` `PostgreSQL` `Prisma` `Playwright` `Docker`<br/>
+**[Source](https://github.com/sharukkhan080/enterprise-fullstack-starter)**
+
 ### WillSeva — AI will planner
 🏆 **2nd Runner-Up, BFSI AI Hackathon 2026** · primary developer on a three-person team
 
